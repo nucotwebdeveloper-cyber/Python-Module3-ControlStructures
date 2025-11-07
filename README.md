@@ -1,2 +1,16 @@
-# Python-Module3-ControlStructures
-This repository contains Python programs for Module 3: Control Structures.  It includes two tasks: 1. Checking whether a number is even or odd using an if-else statement. 2. Calculating the sum of integers from 1 to 50 using a for loop.
+# Module 3: Control Structures in Python
+
+## Overview
+This repository contains two Python programs demonstrating the use of control structures like `if-else` statements and `for` loops.
+
+---
+
+## 🧩 Task 1: Check if a Number is Even or Odd
+### Description:
+This program takes an integer input from the user and checks whether it is even or odd using an if-else condition.
+
+### Code File:
+`even_odd.py`
+
+### Example Output:
+.
